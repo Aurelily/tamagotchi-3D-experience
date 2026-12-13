@@ -6,7 +6,7 @@ Tamagotchi Configurator – A Fun & Interactive 3D Experience! 🎮🐣
 
 ✨ Context : Made for [ThreeJS Journey](https://threejs-journey.com/) Challenge February 2025  
 
-🚀 You can watch and try online [Here](https://design-dev.net/tamagotchi/)!
+🚀 You can watch and try online [Here](https://www.aurel-imagine.com/tamagotchi/)!
 
 -----------------
 
@@ -25,12 +25,12 @@ Hope you enjoy playing with it! 🚀🐾
 ---
 <table>
   <tr>
-    <td><img src="https://design-dev.net/images-github/tamagotchi/planches-mocha.png"  alt="Mocha"></td>
-    <td><img src="https://design-dev.net/images-github/tamagotchi/planches-fruty.png"  alt="Fruty"></td>
+    <td><img src="https://www.aurel-imagine.com/tamagotchi/planches-mocha.png"  alt="Mocha"></td>
+    <td><img src="https://www.aurel-imagine.com/tamagotchi/planches-fruty.png"  alt="Fruty"></td>
   </tr>
     <tr>
-    <td><img src="https://design-dev.net/images-github/tamagotchi/planches-egg.png"  alt="Egg"></td>
-    <td><img src="https://design-dev.net/images-github/tamagotchi/planches-tea.png"  alt="Tea"></td>
+    <td><img src="https://www.aurel-imagine.com/tamagotchi/planches-egg.png"  alt="Egg"></td>
+    <td><img src="https://www.aurel-imagine.com/tamagotchi/planches-tea.png"  alt="Tea"></td>
   </tr>
   </table>
 
